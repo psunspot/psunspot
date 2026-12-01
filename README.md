@@ -18,7 +18,9 @@
 <li>dni and <b>BLOCK ME</b> if youre proship or neutral</li>
 <li>dni if you have any <b>"problematic faves"</b> i.e. jimmy mw, rockzo mtl, bftd, leland olt</li>
 <li>dni if youre fatphobic or think its funny</li>
-<li>i will confront you if you upset me, or my friend. if you are being irritating, i will tell you. im willing to work it out with anyone but if you wont listen, i will not entertain you.</li>
+<li><b>i will confront you if you upset me</b>, or my friend. if you are being irritating, <b>i will tell you.</b></li>
+<li><b>im willing to work out any differences i have with anyone.</b> im an adult and like discussing civilly like one.</li>
+<li>if you act ignorantly about petty arguments and refuse to admit fault <b>im ignoring you.</b></li>
 <li>if you're friends with someone im blocking <b>i'll block you too.</b></li>
 <li>i have a <b>strong contempt</b> for vivziepop but wont block for it</li>
 <li>i have ocd and this makes me do odd things like blocking people who might not have needed blocked. <b>you can ask me to unblock</b> and i will, depending on circumstances.</li>
