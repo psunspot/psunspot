@@ -1,3 +1,5 @@
+
+<p align="center"><a href="https://batterybrides.straw.page/hello">for danny/presidentpickles and anyone who knows them</a></p>
 <img src="https://foolsparadise.neocities.org/graphics/guy.png" width="300px" align="left"/>
 <p align="center"><b><i>jackie, 22, he/him or she/her</i></b></p>
 <p align="center"><img src="https://foolsparadise.neocities.org/graphics/loungelizard.png"/><img src="https://foolsparadise.neocities.org/graphics/Illustration5.png"/><img src="https://foolsparadise.neocities.org/graphics/output_XJPbPB.gif"/><img src="https://foolsparadise.neocities.org/graphics/doctor%20stamp.png"/><img src="https://64.media.tumblr.com/53d821ac5a58d2bbf30983fe3800e03c/363618625983c430-5c/s250x400/5b7c6a8fb47fb601039c896a6ce7a9072f4b08ee.pnj"/></p>
